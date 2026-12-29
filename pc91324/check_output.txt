@@ -1,0 +1,34 @@
+== moments.py ==
+k >= 3283/10000 implies k < 32828591 / 100000000 | contradiction | C < 581/25000
+k >= 1611/5000 implies k < 32216553 / 100000000 | contradiction | C < 539/25000
+k >= 643/2000 implies k < 32144590 / 100000000 | contradiction | C < 2137/100000
+
+== four.py ==
+Checked coefficient triples: 166451
+Largest rounded upper bound for N k: 3159353639
+N = 10000000000
+PASS: C_4 < 0.01995
+
+== radial.py ==
+Radial h enclosure, scale 100000000000000 : 31618149186390 31720094492902
+PASS: 0.01995 < C_rad < 0.02034
+
+== lower.py ==
+C_4 > 1944/100000 | edges 4096 | min margin * 10^12 (floor) 86970152
+C_5 > 2034/100000 | edges 4096 | min margin * 10^12 (floor) 30287987
+C_33 > 2156/100000 | edges 4096 | min margin * 10^12 (floor) 31161559
+
+== audit.py ==
+Midpoint audit: 4 beams | min margin * 10^12 (floor) 86253689
+Midpoint audit: 5 beams | min margin * 10^12 (floor) 29235142
+Midpoint audit: 33 beams | min margin * 10^12 (floor) 30485768
+
+== negative.py ==
+Rejected: undersized branch bound
+Rejected: overstrong k cutoff
+Rejected: missing depth interval
+Rejected: missing infinite depth tail
+Rejected: missing projection interval
+Rejected: excess beam power
+Rejected: inflated barrier
+Rejected: broken polygon
